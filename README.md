@@ -4,6 +4,14 @@ I'm a software engineer with five years of professional experience and an MS in 
 
 I enjoy building software, solving challenging technical problems, and developing a deeper understanding of the systems we rely on.
 
+## Featured Projects
+
+- **[Spreadsheet](https://github.com/reininger-school/spreadsheet)** — A C# desktop spreadsheet application supporting formulas, cell references, undo/redo, and XML serialization.
+
+- **[PostScript Interpreter](https://github.com/reininger-school/Postscript-Interpreter)** — A Python interpreter for a subset of PostScript, supporting both static and dynamic scoping.
+
+- **[IntervalRunner](https://github.com/reininger-school/IntervalRunner)** — An iOS application for designing, tracking, and recording customizable interval workouts, with location tracking and persistent workout history.
+
 ## Professional Experience
 
 My professional background includes:
